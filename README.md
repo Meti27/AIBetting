@@ -21,10 +21,10 @@ This system consists of three main components:
 
 1.  **Clone the repository**:
     ```bash
-    git clone <repository-url>
-    cd <repository-directory>
+    git clone "https://github.com/Meti27/AIBetting"
+    cd <AIBetting>
     ```
-
+s
 2.  **Install dependencies**:
     ```bash
     pip install -r requirements.txt
